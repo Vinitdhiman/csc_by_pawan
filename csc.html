@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CSC by Pawan Kumar | Developed by Vinit</title>
+
+  <!-- SEO & Meta -->
+  <meta name="description" content="Official CSC Website by Pawan Kumar. Access digital services like Aadhaar, PAN, Voter ID, Financial Services, and more. Developed by Vinit.">
+  <meta name="author" content="Vinit">
+  <meta property="og:title" content="CSC by Pawan Kumar" />
+  <meta property="og:description" content="Access Government & Financial Digital Services with ease.">
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_IN" />
+
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 0;
+      background-color: #e0f7fa;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      font-family: cursive;
+      font-size: 36px;
+      margin: 0;
+    }
+
+    nav {
+      background-color: #cce7e8;
+      padding: 10px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      border-radius: 30px;
+      margin: 20px auto;
+      max-width: 500px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: bold;
+      color: #00695c;
+      border-radius: 30px;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #004d40;
+    }
+
+    .contentbox {
+      text-align: center;
+      margin: 20px auto;
+      padding: 10px 0;
+      font-size: 20px;
+      color: #00796b;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 700px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: #004d40;
+    }
+
+    h3 {
+      margin-top: 20px;
+      color: #00796b;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    #contact p {
+      margin: 10px 0;
+    }
+
+    form label {
+      font-weight: bold;
+    }
+
+    input, select, textarea, button {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background-color: #00796b;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #004d40;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #e0f7fa;
+      margin-top: 40px;
+      font-size: 14px;
+      color: #555;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Live Clock -->
+  <div class="contentbox" aria-live="polite">
+    <div id="clock">00:00:00</div>
+    <div id="date">Loading date...</div>
+  </div>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      let hours = now.getHours();
+      const ampm = hours >= 12 ? 'PM' : 'AM';
+      hours = hours % 12 || 12;
+      const minutes = String(now.getMinutes()).padStart(2, '0');
+      const seconds = String(now.getSeconds()).padStart(2, '0');
+      document.getElementById('clock').textContent = `${hours}:${minutes}:${seconds} ${ampm}`;
+
+      const options = { weekday: 'long', year: 'numeric', month: 'short', day: 'numeric' };
+      const dateString = now.toLocaleDateString(undefined, options);
+      document.getElementById('date').textContent = dateString;
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+
+  <header>
+    <h1>CSC by Pawan Kumar</h1>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#request">Your Request</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      Meet <strong>Mr. Pawan Kumar</strong>, the proprietor of this Common Service Centre (CSC). His dedication to digital empowerment has made this CSC a trusted source for government-to-citizen services in the region.
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>CSC Services</h2>
+
+    <h3>📑 Government Services</h3>
+    <ul>
+      <li>Aadhaar Enrollment & Update</li>
+      <li>PAN Card Application</li>
+      <li>Voter ID Registration & Correction</li>
+      <li>Birth & Death Certificate Applications</li>
+      <li>Caste, Income, Domicile Certificate Services</li>
+      <li>E-District Services</li>
+      <li>Ration Card Services</li>
+    </ul>
+
+    <h3>💸 Financial Services</h3>
+    <ul>
+      <li>Banking Services (via DigiPay)</li>
+      <li>Money Transfer</li>
+      <li>Withdrawal & Deposit (AEPS)</li>
+      <li>PM Jan Dhan Yojana</li>
+      <li>PM Kisan Samman Nidhi Registration</li>
+      <li>PMSBY, PMJJBY & Atal Pension Yojana</li>
+      <li>Life & General Insurance Services</li>
+    </ul>
+
+    <h3>🧾 Bill Payments & Utility Services</h3>
+    <ul>
+      <li>Electricity Bill Payment</li>
+      <li>Water Bill Payment</li>
+      <li>Gas Booking & Bill Payment</li>
+    </ul>
+
+    <h3>📚 Education & Skill Development</h3>
+    <ul>
+      <li>Scholarship</li>
+      <li>Online Admission</li>
+    </ul>
+
+    <h3>🏥 Health Services</h3>
+    <ul>
+      <li>Ayushman Bharat Registration</li>
+      <li>Health Insurance Services</li>
+    </ul>
+
+    <h3>🧾 Other Services</h3>
+    <ul>
+      <li>Passport Application Assistance</li>
+      <li>Income Tax Filing</li>
+      <li>Fastag Issuance</li>
+      <li>Digital Signature Certificates (DSC)</li>
+      <li>Travel & Ticket Booking (Railway, Flight, Bus)</li>
+    </ul>
+  </section>
+
+  <section id="request">
+    <h2>Your Request</h2>
+    <p>
+      Need help? Contact us directly or fill out the form below and we’ll respond as soon as possible.
+    </p>
+
+    <form action="mailto:printpage121@gmail.com" method="post" enctype="text/plain">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required autocomplete="name" />
+
+      <label for="email">Email Address:</label>
+      <input type="email" id="email" name="email" required autocomplete="email" />
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" inputmode="numeric" maxlength="10" />
+
+      <label for="service">Service Requested:</label>
+      <select id="service" name="service" required>
+        <option value="">--Please choose an option--</option>
+        <option value="aadhaar">Aadhaar Enrollment & Update</option>
+        <option value="pan">PAN Card Application</option>
+        <option value="voter_id">Voter ID Registration</option>
+        <option value="certificate">Birth/Death Certificate</option>
+        <option value="financial">Financial Services</option>
+        <option value="education">Education & Skill Development</option>
+        <option value="health">Health Services</option>
+        <option value="others">Other</option>
+      </select>
+
+      <label for="message">Additional Details:</label>
+      <textarea id="message" name="message" rows="4" placeholder="Write your request here..."></textarea>
+
+      <button type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Information</h2>
+
+    <p><strong>📍 Address:</strong>
+      <a href="https://www.google.com/maps?q=CSC+Center,+Kheri+Markanda+136118" target="_blank" rel="noopener">
+        CSC Center, Opp. New Bus Stand, Vill. Kheri Markanda (136118), Haryana, India
+      </a>
+    </p>
+
+    <p><strong>📞 Phone:</strong> <a href="tel:+918059299828">+91-80592-99828</a></p>
+    <p><strong>📧 Email:</strong> <a href="mailto:printpage121@gmail.com">printpage121@gmail.com</a></p>
+    <p><strong>🕒 Hours:</strong> Monday – Saturday, 9:00 AM – 6:00 PM</p>
+
+    <p>
+      <a href="https://wa.me/918059299828" target="_blank" style="display:inline-block; padding:10px 20px; background-color:#25D366; color:#fff; border-radius:5px; text-decoration:none; font-weight:bold;">
+        💬 Chat on WhatsApp
+      </a>
+    </p>
+
+    <div style="margin-top: 20px;">
+      <iframe
+        src="https://www.google.com/maps?q=Kheri+Markanda+136118&output=embed"
+        width="100%"
+        height="300"
+        style="border:0; border-radius:10px;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CSC by Pawan Kumar. All rights reserved.</p>
+    <p>🌐 Website developed by <strong>Vinit</strong></p>
+  </footer>
+
+</body>
+</html>
